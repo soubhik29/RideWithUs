@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Ride | RideWithUs</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Ride<span>With</span>Us.</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="motorcycles.html">Motorcycles</a>
+        </nav>
+    </header>
+
+    <main class="account-page">
+        <section class="account-box">
+            <p class="eyebrow">LET'S GET YOU MOVING</p>
+            <h1>Book your <em>ride.</em></h1>
+            <p class="account-description">Choose your rental date and duration.</p>
+
+            <div class="payment-summary">
+                <p>SELECTED VEHICLE</p>
+                <h2 id="selected-vehicle">Your vehicle</h2>
+                <p>Rental price: ₹<span id="daily-price">0</span> / day</p>
+            </div>
+
+            <form onsubmit="return saveBooking(event)">
+                <label for="vehicle">Vehicle</label>
+                <input type="text" id="vehicle" readonly required>
+
+                <label for="start-date">Pickup Date</label>
+                <input type="date" id="start-date" required>
+
+                <label for="days">Number of Rental Days</label>
+                <select id="days" required>
+                    <option value="1">1 Day</option>
+                    <option value="2">2 Days</option>
+                    <option value="3">3 Days</option>
+                    <option value="4">4 Days</option>
+                    <option value="5">5 Days</option>
+                    <option value="6">6 Days</option>
+                    <option value="7">7 Days</option>
+                    <option value="10">10 Days</option>
+                    <option value="15">15 Days</option>
+                </select>
+
+                <div class="payment-summary">
+                    <p>ESTIMATED RENTAL TOTAL</p>
+                    <h2 id="estimated-total">₹0</h2>
+                </div>
+
+                <button type="submit" class="form-button">CONTINUE TO PAYMENT ↗</button>
+            </form>
+
+            <p class="account-note">Demo booking only. No real reservation is made.</p>
+        </section>
+    </main>
+
+    <footer class="simple-footer">
+        © 2026 RideWithUs. All rights reserved.
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

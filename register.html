@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | RideWithUs</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Ride<span>With</span>Us.</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="motorcycles.html">Motorcycles</a>
+        </nav>
+        <a href="login.html" class="login-button">Login ↗</a>
+    </header>
+
+    <main class="account-page">
+        <section class="account-box">
+            <p class="eyebrow">JOIN RIDEWITHUS</p>
+            <h1>Create your <em>account.</em></h1>
+            <p class="account-description">Enter your details to get started.</p>
+
+            <form onsubmit="return registerUser(event)">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter your full name" minlength="3" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="10-digit phone number" pattern="[0-9]{10}" required>
+
+                <label for="password">Create Password</label>
+                <input type="password" id="password" placeholder="At least 6 characters" minlength="6" required>
+
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" placeholder="Enter password again" minlength="6" required>
+
+                <button type="submit" class="form-button">CREATE ACCOUNT ↗</button>
+            </form>
+
+            <p class="account-link">Already registered? <a href="login.html">Login here</a></p>
+            <p class="account-note">Demo registration. Details are stored in this browser only.</p>
+        </section>
+    </main>
+
+    <footer class="simple-footer">
+        © 2026 RideWithUs. All rights reserved.
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

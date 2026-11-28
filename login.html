@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | RideWithUs</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Ride<span>With</span>Us.</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="motorcycles.html">Motorcycles</a>
+        </nav>
+        <a href="register.html" class="login-button">Register ↗</a>
+    </header>
+
+    <main class="account-page">
+        <section class="account-box">
+            <p class="eyebrow">WELCOME BACK</p>
+            <h1>Login to your <em>account.</em></h1>
+            <p class="account-description">Enter your registered email and password to continue.</p>
+
+            <form onsubmit="return loginUser(event)">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your registered email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                <button type="submit" class="form-button">LOGIN TO YOUR ACCOUNT ↗</button>
+            </form>
+
+            <p class="account-link">Don't have an account? <a href="register.html">Create one</a></p>
+            <p class="account-note">Student project demo. Login details are saved only in this browser.</p>
+        </section>
+    </main>
+
+    <footer class="simple-footer">
+        © 2026 RideWithUs. All rights reserved.
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

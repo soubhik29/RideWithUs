@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment | RideWithUs</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Ride<span>With</span>Us.</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="motorcycles.html">Motorcycles</a>
+        </nav>
+    </header>
+
+    <main class="account-page">
+        <section class="account-box">
+            <p class="eyebrow">FINAL STEP</p>
+            <h1>Complete your <em>booking.</em></h1>
+            <p class="account-description">Review your booking details and select a demo payment method.</p>
+
+            <div class="payment-summary">
+                <p>YOUR BOOKING</p>
+                <div class="summary-row">
+                    <span>Vehicle</span>
+                    <strong id="summary-vehicle">-</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Pickup date</span>
+                    <strong id="summary-date">-</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Rental duration</span>
+                    <strong id="summary-days">-</strong>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Estimated total</span>
+                    <strong id="summary-total">₹0</strong>
+                </div>
+            </div>
+
+            <form onsubmit="return confirmBooking(event)">
+                <label for="payment-method">Choose Payment Method</label>
+                <select id="payment-method" required>
+                    <option value="">Select a payment method</option>
+                    <option value="UPI">UPI</option>
+                    <option value="Debit Card">Debit Card</option>
+                    <option value="Credit Card">Credit Card</option>
+                    <option value="Net Banking">Net Banking</option>
+                </select>
+
+                <button type="submit" class="form-button">CONFIRM DEMO BOOKING ↗</button>
+            </form>
+
+            <p class="account-note">Demo only. No real payment will be collected.</p>
+        </section>
+    </main>
+
+    <footer class="simple-footer">
+        © 2026 RideWithUs. All rights reserved.
+    </footer>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
